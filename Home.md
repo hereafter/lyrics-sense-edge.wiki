@@ -1,1 +1,4 @@
-Welcome to the lyrics-sense-edge wiki!
+**Lyrics Sense for Edge**
+
+Give your browser Spider Sense for Lyrics.
+
